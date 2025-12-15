@@ -1,5 +1,5 @@
 {
-  "name": "@mauricio.wolff/mcp-obsidian",
+  "name": "@iflow-mcp/mcp-obsidian",
   "version": "0.7.2",
   "description": "Universal AI bridge for Obsidian vaults - connect any MCP-compatible assistant",
   "author": "bitbonsai",
@@ -8,7 +8,7 @@
   "main": "dist/server.js",
   "bin": {
     "mcp-obsidian": "./dist/server.js",
-    "@mauricio.wolff/mcp-obsidian": "./dist/server.js"
+    "@iflow-mcp/mcp-obsidian": "./dist/server.js"
   },
   "files": [
     "dist/**/*",
